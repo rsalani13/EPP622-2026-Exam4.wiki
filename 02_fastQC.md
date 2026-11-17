@@ -42,3 +42,5 @@ run the script:
 `sbatch fastqc.sh`
 
 > Note: I copied files to my exam4 directory for ease of access, but this script links directly to the original files. Either work, but I kept this path to reduce room for error.
+
+path to multipc report: `/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/fastqc/multiqc_report.html`
