@@ -4,7 +4,8 @@ mkdir STAR
 cd STAR
 ```
 
-make index for reference genome
+__Make index for reference genome__
+
 `nano index.sh`
 ```
 #!/bin/bash
@@ -34,11 +35,13 @@ STAR \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 ```
+
 `sbatch index.sh`
 
 
 
-Map reads using star
+__Map reads using STAR__
+
 `nano star.sh`
 ```
 #!/bin/bash
@@ -88,5 +91,9 @@ done
 `sbatch star.sh`
 
 
-run multiqc
+__Run multiqc__
+
 `multiqc .`
+
+
+Path to multiqc report: `path`
