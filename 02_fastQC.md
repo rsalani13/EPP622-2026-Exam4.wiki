@@ -44,6 +44,6 @@ __Run the script__
 > Note: I copied files to my exam4 directory for ease of access, but this script links directly to the original files. Either work, but I kept this path to reduce room for error.
 
 
-__Path to multiqc report: __
+__Path to multiqc report:__
 
 `/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/fastqc/multiqc_report.html`
