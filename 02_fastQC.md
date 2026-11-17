@@ -10,3 +10,5 @@ make a script
 ```
 SCRIPT
 ```
+
+`sbatch fastqc.sh`
