@@ -38,9 +38,12 @@ fastqc --outdir ./fastqc_output -t 4 /lustre/isaac24/proj/UTK0505/module4_r$
 multiqc ./fastqc_output
 ```
 
-run the script:
+Run the script:
 `sbatch fastqc.sh`
 
 > Note: I copied files to my exam4 directory for ease of access, but this script links directly to the original files. Either work, but I kept this path to reduce room for error.
 
-path to multipc report: `/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/fastqc/multiqc_report.html`
+
+Path to multiqc report: 
+
+`/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/fastqc/multiqc_report.html`
