@@ -1,4 +1,4 @@
-Make a STAR directory
+__Make a STAR directory__
 ```
 mkdir STAR
 cd STAR
