@@ -96,4 +96,4 @@ __Run multiqc__
 `multiqc .`
 
 
-Path to multiqc report: `path`
+Path to multiqc report: `/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/multiqc_report.html`
