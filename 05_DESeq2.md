@@ -174,3 +174,8 @@ idx <- identify(res$baseMean, res$log2FoldChange)
 # now see the gene name of that point
 rownames(res)[idx]
 ```
+
+
+
+next step: A DESeq2 (or equivalent) results table of differentially expressed genes, with your significance thresholds stated explicitly.
+At least two diagnostic/result plots — e.g. PCA or sample-distance heatmap, plus an MA plot or volcano plot.
