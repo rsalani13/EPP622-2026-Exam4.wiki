@@ -1,0 +1,1 @@
+open R, use working directory path ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/GO `
