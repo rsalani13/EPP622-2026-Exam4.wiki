@@ -1,3 +1,4 @@
+mkdir GO
 open R, use working directory path ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/GO `
 
 R-script:
@@ -141,3 +142,5 @@ pathview(gene.data  = gene_list,
          pathway.id = "ath04075",
          species    = "ath")
 ```
+
+did this in deseq2 directory on accident - move output files to separate GO directory: ' mv deseq2/ath* GO '
