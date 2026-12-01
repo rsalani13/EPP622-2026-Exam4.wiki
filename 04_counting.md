@@ -1,3 +1,12 @@
+make a directory
+```
+mkdir 03_featureCounts
+cd 03_featureCounts
+```
+> i'm naming it this just for ease of scripting based on in-class labs moving forward...
+
+
+
 Script for feature counts!
 
 ```
