@@ -109,6 +109,18 @@ I tried to run samtools but it wasn't in this environment so I activated a past 
 write script for running samtools
 ` nano samtools.sh `
 ```
+#!/bin/bash
+#SBATCH --job-name star
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=02:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=rsalani@vols.utk.edu
+#SBATCH --mem=64G
+
 for bamfile in *bam
 do
 	# Remove the STAR BAM filename suffix
@@ -122,7 +134,7 @@ do
 done
 ```
 run script
-` bash samtools.sh `
+` sbatch samtools.sh `
 
 run multiqc
 ` multiqc . `
