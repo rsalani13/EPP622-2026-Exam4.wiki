@@ -150,3 +150,4 @@ pathview(gene.data  = gene_list,
 ## Results ##
 
 
+<img width="1095" height="1726" alt="image" src="https://github.com/user-attachments/assets/afff6250-a498-49f6-bd00-85990ecdaea6" />
