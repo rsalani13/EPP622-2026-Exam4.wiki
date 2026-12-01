@@ -95,5 +95,36 @@ __Run multiqc__
 
 `multiqc .`
 
+renaming this so i can re-run multiqc after running samtools
+` mv multiqc_report. html STAR_initial_multiqc_report.html `
 
-Path to multiqc report: `/lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/multiqc_report.html`
+Path to multiqc report: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/STAR_initial_multiqc_report.html `
+
+
+### samtools ###
+I tried to run samtools but it wasn't in this environment so I activated a past environment
+
+` conda activate snps `
+
+write script for running samtools
+` nano samtools.sh `
+```
+for bamfile in *bam
+do
+	# Remove the STAR BAM filename suffix
+	SAMPLE=${bamfile%.Aligned.sortedByCoord.out.bam}
+	echo $SAMPLE
+
+	samtools stats -@ 2 $bamfile > $SAMPLE.stats.txt
+	samtools flagstat -@ 2 $bamfile > $SAMPLE.flagstat.txt
+	samtools coverage $bamfile > $SAMPLE.coverage.txt
+
+done
+```
+run script
+` bash samtools.sh `
+
+run multiqc
+` multiqc . `
+
+Path to samtools multiqc: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/multiqc_report.html `
