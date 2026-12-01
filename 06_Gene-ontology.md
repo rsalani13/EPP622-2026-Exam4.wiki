@@ -144,4 +144,4 @@ pathview(gene.data  = gene_list,
          species    = "ath")
 ```
 
-did this in deseq2 directory on accident - move output files to separate GO directory: ' mv deseq2/ath* GO '
+> i did this in deseq2 directory on accident --> move output files to separate GO directory: ' mv deseq2/ath* GO '
