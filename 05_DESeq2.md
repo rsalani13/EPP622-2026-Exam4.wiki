@@ -192,6 +192,7 @@ Heat Map
 
 Volcano Plot
 
+Path to DESeq2 tables: (INSERT PATHS TO BOTH CSV TABLES HERE) 
 
 next step: A DESeq2 (or equivalent) results table of differentially expressed genes, with your significance thresholds stated explicitly.
 At least two diagnostic/result plots — e.g. PCA or sample-distance heatmap, plus an MA plot or volcano plot.
