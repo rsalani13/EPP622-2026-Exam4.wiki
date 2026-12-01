@@ -50,4 +50,4 @@ do
 done
 ```
 
-can do multiqc... not rn tho...
+mutiqc report path: ' /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/03_featureCounts/multiqc_report.html `
