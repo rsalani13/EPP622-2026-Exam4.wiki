@@ -150,4 +150,13 @@ pathview(gene.data  = gene_list,
 ## Results ##
 
 
+<img width="1117" height="780" alt="image" src="https://github.com/user-attachments/assets/d0fc1fb5-cdf0-40c4-8ccd-9f66fa719ce5" />
+
+<img width="1197" height="894" alt="image" src="https://github.com/user-attachments/assets/8b59ee1c-1453-4d2f-a4ec-c1e7ce634474" />
+
+**Top terms:** 
+_Cold acclimation_ : 
+
+_Cellular response to hypoxia_ : 
+
 <img width="1095" height="1726" alt="image" src="https://github.com/user-attachments/assets/afff6250-a498-49f6-bd00-85990ecdaea6" />
