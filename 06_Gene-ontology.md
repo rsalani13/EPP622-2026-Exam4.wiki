@@ -149,6 +149,7 @@ pathview(gene.data  = gene_list,
 
 ## Results ##
 
+Enrichment analysis showed that cold-stressed seedlings showed activation of genes associated with responses to cold, cold acclimation, hypoxia, and decreased oxygen levels. Suppressed genes were enriched for glucosinolate biosynthesis, sulfate assimilation, and ribosomal processes, indicating reduced activity in some metabolic and protein pathways. This indicates that cold stress may cause protective stress response mechanisms while suppressing other cellular processes, reflecting a shift in gene expression to accommodate environmental stress.
 
 <img width="1117" height="780" alt="image" src="https://github.com/user-attachments/assets/d0fc1fb5-cdf0-40c4-8ccd-9f66fa719ce5" />
 
