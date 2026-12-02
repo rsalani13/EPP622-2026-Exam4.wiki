@@ -155,8 +155,8 @@ pathview(gene.data  = gene_list,
 <img width="1197" height="894" alt="image" src="https://github.com/user-attachments/assets/8b59ee1c-1453-4d2f-a4ec-c1e7ce634474" />
 
 **Top terms:** 
-_Cold acclimation_ : 
+_Cold acclimation_ : Changes in expression of genes related to cold acclimation indicate physiological and molecular changes in order to accommodate dropping temperatures. This is a broad category where we would expect to see change in a study on cold-tolerance. This may include changes in genes that control membrane fluidity, stress responses, and the production of protective molecules (like proteins to stabilize existing processes or sugars to reduce chances of freezing).
 
-_Cellular response to hypoxia_ : 
+_Cellular response to hypoxia_ : Changes in expression of genes related to cellular responses to hypoxia indicate that dropping temperatures affect cell respiration, preventing the cell from acquiring oxygen. Change in this category is expected because low temperatures slow down metabolic processes and may alter the cell's ability to maintain homeostasis. 
 
 <img width="1095" height="1726" alt="image" src="https://github.com/user-attachments/assets/afff6250-a498-49f6-bd00-85990ecdaea6" />
