@@ -140,3 +140,16 @@ run multiqc
 ` multiqc . `
 
 Path to samtools multiqc: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/multiqc_report.html `
+
+
+
+### STAR Mapping Summary ###
+Sample ID | Input Reads | Uniquely Mapped Reads | Uniquely Mapped (%) | Multi-mapped Reads | Multi-mapped (%) | Unmapped: Too Short (%)
+-- | -- | -- | -- | -- | -- | --
+Col_0h_rep1 | 25,963,950 | 25,283,688 | 97.38 | 282,886 | 1.09 | 1.53
+Col_0h_rep2 | 26,387,873 | 25,683,053 | 97.33 | 283,924 | 1.08 | 1.59
+Col_0h_rep3 | 24,861,325 | 24,190,692 | 97.30 | 272,476 | 1.10 | 1.60
+Col_3h_rep1 | 26,889,089 | 26,177,791 | 97.35 | 288,894 | 1.07 | 1.57
+Col_3h_rep2 | 28,472,222 | 27,763,006 | 97.51 | 287,141 | 1.01 | 1.48
+Col_3h_rep3 | 25,054,679 | 24,374,512 | 97.29 | 289,253 | 1.15 | 1.56
+
