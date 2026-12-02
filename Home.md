@@ -3,6 +3,7 @@ Welcome to the EPP622-2026-Exam4 wiki!
 Option 1: RNA-Seq
 
 Species: Arabidopsis 
+> 2-week-old Arabidopsis seedlings were treated with or without cold at 4°C; samples taken at 0 and 3 hrs
 
 ### Sample Metadata ###
 
