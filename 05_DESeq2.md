@@ -188,6 +188,7 @@ counts matrix! : ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/deseq2/co
 significance threshold: padj < 0.05
 
 number of significant genes: 8130
+> this is a lot of genes, but this makes sense because temperature stress affects the whole plant. It can cause issues with maintaining cellular processes/homeostasis (causing unintentional expression changes), standard stress responses to accommodate this, and cold-specific responses.
 
 ### Mean of normalized counts ###
 <img width="845" height="477" alt="image" src="https://github.com/user-attachments/assets/acb2517d-e07e-4c49-beaf-31207b2d749b" />
