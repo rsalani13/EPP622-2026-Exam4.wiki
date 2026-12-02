@@ -96,10 +96,11 @@ __Run multiqc__
 `multiqc .`
 
 renaming this so i can re-run multiqc after running samtools
-` mv multiqc_report. html STAR_initial_multiqc_report.html `
+` mv multiqc_report.html STAR_initial_multiqc_report.html `
 
 Path to multiqc report: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/STAR/STAR_initial_multiqc_report.html `
 
+> BAM files are within STAR directory
 
 ### samtools ###
 I tried to run samtools but it wasn't in this environment so I activated a past environment
