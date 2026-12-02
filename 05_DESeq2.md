@@ -183,6 +183,8 @@ path to DESeq2 csv, STAR counts: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/an
 
 path to DESeq2 csv, significant results: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/deseq2/star_featurecounts_sig_results.csv `
 
+counts matrix! : ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/deseq2/count_matrix.csv `
+
 significance threshold: padj < 0.05
 
 number of significant genes: 8130
