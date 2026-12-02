@@ -163,8 +163,7 @@ pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
 
 ##-------------------
 ## interactive plot
-## This crashed my R session on isaac, so leaving for the end in case it crashes again
-## Save any code or results before running!
+
 ##-------------------
 plotMA(res_time, ylim=c(-12,12))
 
@@ -177,6 +176,16 @@ rownames(res)[idx]
 
 
 ## Results ##
+
+path to DESeq2 csv, STAR counts: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/deseq2/star_featurecounts_results.csv `
+
+
+path to DESeq2 csv, significant results: ` /lustre/isaac24/proj/UTK0505/rsalani/exam4/analyses/deseq2/star_featurecounts_sig_results.csv `
+
+significance threshold: padj < 0.05
+
+number of significant genes: 8130
+
 
 <img width="845" height="477" alt="image" src="https://github.com/user-attachments/assets/acb2517d-e07e-4c49-beaf-31207b2d749b" />
 
