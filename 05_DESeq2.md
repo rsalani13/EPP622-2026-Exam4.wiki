@@ -1,7 +1,8 @@
+```
 cd ../
 mkdir deseq2
 cd deseq2
-
+```
 
 
 ### open R! open it using path ` /lustre/isaac24/project/UTK0505/rsalani/exam4/analyses/deseq2/ `
