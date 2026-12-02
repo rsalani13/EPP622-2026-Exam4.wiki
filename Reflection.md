@@ -1,12 +1,12 @@
 > Within your list of top DEGs, what is the log 2 fold expression between normal and cold stress for COR and CBF? (See figure 9 in the paper) Are the COR and CBF up or down regulated in the cold stressed samples?
 
-gene| log2FoldChange
--- | --
-AT4G25470 | 9.487002693
-AT1G11210 | 7.407336229
-AT1G76650 | 6.795398676
-AT5G37260 | 6.015618586
-AT1G22570 | 5.698948215
+gene| log2FoldChange | category
+-- | -- | -- 
+AT4G25470 | 9.487002693 | CBF2
+AT1G11210 | 7.407336229 | DUF761
+AT1G76650 | 6.795398676 | CML38 (CBF regulator)
+AT5G37260 | 6.015618586 | RVE2
+AT1G22570 | 5.698948215 | superfamily facilitator protein
 
 CBF genes are upregulated in the cold stressed samples. COR genes are both up- and down- regulated, but the majority of COR genes are upregulated. 179 of the top 200 DEG genes have positive log2 fold change and are upregulated.
 
