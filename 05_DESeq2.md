@@ -186,22 +186,18 @@ significance threshold: padj < 0.05
 
 number of significant genes: 8130
 
-
+### Mean of normalized counts ###
 <img width="845" height="477" alt="image" src="https://github.com/user-attachments/assets/acb2517d-e07e-4c49-beaf-31207b2d749b" />
 
-Mean of normalized counts
 
 
+### Heat Map ###
 <img width="857" height="485" alt="image" src="https://github.com/user-attachments/assets/380ce604-e424-47c7-8e65-2c39cd81259e" />
 
-Heat Map
 
 
+
+### Volcano Plot ###
 <img width="1007" height="581" alt="image" src="https://github.com/user-attachments/assets/c781d183-0dd8-4451-8d12-5e24b72dfaca" />
 
-Volcano Plot
 
-Path to DESeq2 tables: (INSERT PATHS TO BOTH CSV TABLES HERE) 
-
-next step: A DESeq2 (or equivalent) results table of differentially expressed genes, with your significance thresholds stated explicitly.
-At least two diagnostic/result plots — e.g. PCA or sample-distance heatmap, plus an MA plot or volcano plot.
