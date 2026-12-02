@@ -8,7 +8,7 @@ AT1G76650 | 6.795398676
 AT5G37260 | 6.015618586
 AT1G22570 | 5.698948215
 
-CFB genes are upregulated in the cold stressed samples. COR genes are both up- and down- regulated, but the majority of COR genes are upregulated. 179 of the top 200 DEG genes have positive log2 fold change and are upregulated.
+CBF genes are upregulated in the cold stressed samples. COR genes are both up- and down- regulated, but the majority of COR genes are upregulated. 179 of the top 200 DEG genes have positive log2 fold change and are upregulated.
 
 > Walk through your mapping qc and featureCounts output. What fraction of reads mapped uniquely? Is anything in those numbers a red flag, and how would you know? What percent of reads are unmapped, multimapping and no feature? What do each of these categories mean? Is anything in those numbers a red flag, and how would you know?
 
